@@ -1,0 +1,34 @@
+# meu-estudo-caso
+
+## Descrição do Projeto
+[cite_start]Este projeto é um estudo de caso dividido em duas partes: uma aplicação Web e uma aplicação Mobile, ambas desenvolvidas para simular a listagem e detalhes de alunos, consumindo uma API REST[cite: 3, 6, 7].
+
+## Estrutura
+- [cite_start]`web/`: Aplicação Web construída com React e Vite.
+- [cite_start]`mobile/`: Aplicação Mobile construída com React Native e Expo.
+
+## 💻 Parte 1: Aplicação Web
+
+### [cite_start]Rotas Implementadas [cite: 56]
+- [cite_start]`/`: Listagem de alunos (Página inicial)[cite: 23].
+- [cite_start]`/aluno/:id`: Detalhes de um aluno específico[cite: 24].
+
+### [cite_start]Passos para Rodar Localmente (Web) [cite: 57]
+1. Acesse o diretório: `cd web`
+2. Instale as dependências: `npm install` (ou `yarn`)
+3. Inicie o projeto: `npm run dev`
+
+### [cite_start]Instruções para Rodar Testes (Web) [cite: 58]
+1. Acesse o diretório: `cd web`
+2. Execute os testes: `npm test` (ou o comando configurado para o Vitest)
+
+## 📱 Parte 2: Aplicação Mobile
+
+### [cite_start]Passos para Rodar Localmente (Mobile) [cite: 57]
+1. Acesse o diretório: `cd mobile`
+2. Instale as dependências: `npm install` (ou `yarn`)
+3. Inicie o Expo: `npx expo start`
+4. Use o app Expo Go no seu celular ou um emulador.
+
+## 🔗 API de Alunos
+[cite_start]A documentação da API consumida pode ser acessada via Swagger[cite: 28, 29].
